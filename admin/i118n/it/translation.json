@@ -1,0 +1,11 @@
+{
+  "Marstek Local": "Marstek Local",
+  "Connects to a Marstek device over the local network using the Open API.": "Connects to a Marstek device over the local network using the Open API.",
+  "Device IP address": "Device IP address",
+  "IP address of the Marstek device": "IP address of the Marstek device",
+  "UDP port": "UDP port",
+  "UDP port of the Marstek Open API": "UDP port of the Marstek Open API",
+  "Poll interval in seconds": "Poll interval in seconds",
+  "How often the adapter polls the device": "How often the adapter polls the device",
+  "Tip: Assign a fixed IP address to the Marstek device in your router for stable operation.": "Tip: Assign a fixed IP address to the Marstek device in your router for stable operation."
+}

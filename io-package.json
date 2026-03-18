@@ -1,0 +1,69 @@
+{
+  "common": {
+    "name": "marstek-local",
+    "version": "1.0.1",
+    "news": {
+      "1.0.1": {
+        "en": "Fixed battery power calculation.",
+        "de": "Berechnung der Batterieleistung korrigiert."
+      },
+      "1.0.0": {
+        "en": "Initial community release of the local Marstek adapter.",
+        "de": "Erste Community-Version des lokalen Marstek-Adapters."
+      }
+    },
+    "titleLang": {
+      "en": "Marstek Local",
+      "de": "Marstek Local"
+    },
+    "desc": {
+      "en": "Local UDP adapter for Marstek battery systems",
+      "de": "Lokaler UDP-Adapter für Marstek-Batteriesysteme"
+    },
+    "authors": [
+      "Marcel Bayard"
+    ],
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "platform": "Javascript/Node.js",
+    "mode": "daemon",
+    "type": "energy",
+    "tier": 3,
+    "compact": true,
+    "connectionType": "local",
+    "dataSource": "poll",
+    "enabled": true,
+    "icon": "marstek-local.png",
+    "extIcon": "https://raw.githubusercontent.com/gintonik1980/ioBroker.marstek-local/main/admin/marstek-local.png",
+    "readme": "https://github.com/gintonik1980/ioBroker.marstek-local/blob/main/README.md",
+    "loglevel": "info",
+    "adminUI": {
+      "config": "json"
+    },
+    "keywords": [
+      "marstek",
+      "battery",
+      "energy",
+      "udp",
+      "local"
+    ],
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.17"
+      }
+    ]
+  },
+  "native": {
+    "ip": "192.168.178.1",
+    "port": 30000,
+    "pollInterval": 60
+  },
+  "objects": []
+}

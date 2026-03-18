@@ -1,0 +1,27 @@
+{
+  "name": "iobroker.marstek-local",
+  "version": "1.0.1",
+  "description": "Local UDP adapter for Marstek battery systems",
+  "author": "Marcel Bayard",
+  "license": "MIT",
+  "main": "main.js",
+
+  "keywords": [
+    "ioBroker",
+    "marstek",
+    "battery",
+    "energy"
+  ],
+
+  "engines": {
+    "node": ">=18"
+  },
+
+  "dependencies": {
+    "@iobroker/adapter-core": "^3.3.2"
+  },
+
+  "devDependencies": {
+    "@iobroker/testing": "5.2.2"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "i18n": true,
+  "type": "panel",
+  "items": {
+    "header1": {
+      "type": "header",
+      "text": "Marstek Local"
+    },
+    "introText": {
+      "type": "staticText",
+      "text": "Connects to a Marstek device over the local network using the Open API.",
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    },
+    "ip": {
+      "type": "text",
+      "label": "Device IP address",
+      "help": "IP address of the Marstek device",
+      "default": "192.168.178.122",
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 6,
+      "xl": 6
+    },
+    "port": {
+      "type": "number",
+      "label": "UDP port",
+      "help": "UDP port of the Marstek Open API",
+      "default": 30000,
+      "min": 1,
+      "max": 65535,
+      "xs": 12,
+      "sm": 12,
+      "md": 3,
+      "lg": 3,
+      "xl": 3
+    },
+    "pollInterval": {
+      "type": "number",
+      "label": "Poll interval in seconds",
+      "help": "How often the adapter polls the device",
+      "default": 60,
+      "min": 5,
+      "max": 3600,
+      "xs": 12,
+      "sm": 12,
+      "md": 3,
+      "lg": 3,
+      "xl": 3
+    },
+    "helpText": {
+      "type": "staticText",
+      "text": "Tip: Assign a fixed IP address to the Marstek device in your router for stable operation.",
+      "xs": 12,
+      "sm": 12,
+      "md": 12,
+      "lg": 12,
+      "xl": 12
+    }
+  }
+}
