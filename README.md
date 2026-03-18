@@ -26,4 +26,4 @@ In ioBroker Admin:
 4. Enter the repository URL:
 
 ```text
-https://github.com/gintonik1980/ioBroker.marstek-local
+https://github.com/gintonik1980/marstektestadappter
